@@ -1,0 +1,37 @@
+{
+  "name": "brakelight",
+  "version": "0.1.0",
+  "description": "See what a turn's subagents will cost before they run, and get asked before one turn eats your week.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/brakelight",
+  "repository": "https://github.com/mturacode/brakelight",
+  "license": "MIT",
+  "keywords": [
+    "subagents",
+    "quota",
+    "usage",
+    "rate-limit",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "brakelight",
+    "shortDescription": "See what subagents cost before they run",
+    "longDescription": "Learns from your own session logs what subagents cost you, forecasts each turn while it grows, and brakes before one turn takes too much of your quota. Nothing leaves the machine.",
+    "developerName": "Turac",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Forecasts subagent usage",
+      "Holds back runaway agent fan-out"
+    ],
+    "websiteURL": "https://github.com/mturacode/brakelight",
+    "defaultPrompt": [
+      "What do my subagents cost me?"
+    ],
+    "brandColor": "#E5322D"
+  }
+}

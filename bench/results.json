@@ -1,0 +1,89 @@
+{
+ "people": 300,
+ "results": [
+  {
+   "name": "light agents",
+   "big": 214,
+   "fine": 20523,
+   "under80": 0.7806336499975889,
+   "arm": {
+    "brakelight": {
+     "caught": 0.9813084112149533,
+     "startedBefore": 0.5727625824712631,
+     "wrong": 0.010427325439750524
+    },
+    "fixed limit of 5": {
+     "caught": 0.9953271028037384,
+     "startedBefore": 0.10855464900955018,
+     "wrong": 0.1764361935389563
+    },
+    "fixed limit of 10": {
+     "caught": 0.9953271028037384,
+     "startedBefore": 0.21710929801910037,
+     "wrong": 0.05506017638746772
+    },
+    "fixed limit of 20": {
+     "caught": 0.985981308411215,
+     "startedBefore": 0.42807970742217194,
+     "wrong": 0.046094625542074746
+    }
+   }
+  },
+  {
+   "name": "usual agents",
+   "big": 1316,
+   "fine": 19307,
+   "under80": 0.7805362944285507,
+   "arm": {
+    "brakelight": {
+     "caught": 0.9468085106382979,
+     "startedBefore": 0.2616160568087966,
+     "wrong": 0.06277515926865904
+    },
+    "fixed limit of 5": {
+     "caught": 0.9612462006079028,
+     "startedBefore": 0.18655237945555586,
+     "wrong": 0.1363754078831512
+    },
+    "fixed limit of 10": {
+     "caught": 0.8822188449848024,
+     "startedBefore": 0.2801988400998195,
+     "wrong": 0.01144662557621588
+    },
+    "fixed limit of 20": {
+     "caught": 0.8252279635258358,
+     "startedBefore": 0.5206498289868511,
+     "wrong": 0.0056456207593100945
+    }
+   }
+  },
+  {
+   "name": "heavy agents",
+   "big": 3770,
+   "fine": 16592,
+   "under80": 0.7941754248109223,
+   "arm": {
+    "brakelight": {
+     "caught": 0.8050397877984085,
+     "startedBefore": 0.33877603215226776,
+     "wrong": 0.15591851494696238
+    },
+    "fixed limit of 5": {
+     "caught": 0.6997347480106101,
+     "startedBefore": 0.4341656778577219,
+     "wrong": 0.06738187078109932
+    },
+    "fixed limit of 10": {
+     "caught": 0.3506631299734748,
+     "startedBefore": 0.3145962266380094,
+     "wrong": 0.000060270009643201545
+    },
+    "fixed limit of 20": {
+     "caught": 0.3050397877984085,
+     "startedBefore": 0.5500121369205428,
+     "wrong": 0
+    }
+   }
+  }
+ ]
+}

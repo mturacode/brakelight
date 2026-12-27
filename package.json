@@ -1,0 +1,40 @@
+{
+  "name": "brakelight",
+  "version": "0.1.0",
+  "description": "See what a turn's subagents will cost before they run, and get asked before one turn eats your week.",
+  "type": "module",
+  "bin": {
+    "brakelight": "bin/brakelight.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "hooks",
+    "skills",
+    ".claude-plugin",
+    ".codex-plugin",
+    "assets"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench/run.js"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "claude-code-plugin",
+    "codex-plugin",
+    "subagents",
+    "quota",
+    "usage",
+    "rate-limit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mturacode/brakelight.git"
+  },
+  "license": "MIT"
+}

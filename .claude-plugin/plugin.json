@@ -1,0 +1,19 @@
+{
+  "name": "brakelight",
+  "version": "0.1.0",
+  "description": "See what a turn's subagents will cost before they run, and get asked before one turn eats your week.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/brakelight",
+  "repository": "https://github.com/mturacode/brakelight",
+  "license": "MIT",
+  "keywords": [
+    "subagents",
+    "quota",
+    "usage",
+    "rate-limit",
+    "codex"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "brakelight",
+  "description": "See what a turn's subagents will cost before they run, and get asked before one turn eats your week.",
+  "owner": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "plugins": [
+    {
+      "name": "brakelight",
+      "source": "./",
+      "description": "See what a turn's subagents will cost before they run, and get asked before one turn eats your week."
+    }
+  ]
+}
